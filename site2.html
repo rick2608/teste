@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+</head>
+
+<body>
+
+    <img src="login-7103076_640.png" alt="" id="minhaImagem" style="width: 200px; cursor: pointer;">
+
+
+
+
+
+    <div id="minhaDiv" style="display: none; background-color: black; padding: 290px;">
+
+
+
+        
+        <div id="caixa">
+            <br>
+            <img src="logo.jpg">
+            <h1> Seja bem vindo ao login</h1>
+
+
+            <h3 id="letra"></h3>
+
+
+
+            <input id="usuario" placeholder="Login">
+
+            <br>
+
+            <input id="senha" placeholder="Password">
+
+
+            <button onclick="testando()" id="loginForm">Logar</button>
+            
+        </div>
+    </div>
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        const imagem = document.getElementById('minhaImagem');
+        const div = document.getElementById('minhaDiv');
+
+        imagem.addEventListener('click', () => {
+            if (div.style.display === 'none') {
+                div.style.display = 'block';
+            } else {
+                div.style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+
+</html>

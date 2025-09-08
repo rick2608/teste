@@ -1,0 +1,53 @@
+ body {
+     background-image: url(Captura\ de\ tela\ 2025-09-03\ 092457.png);
+     background-size: cover;
+     background-repeat: no-repeat;
+ }
+
+ .caixa {
+     display: flex;
+     width: 100%;
+     height: 929px;
+     color: white;
+     flex-direction: column-reverse;
+     align-items: center;
+     background-color: transparent;
+ }
+
+ a {
+     font-size: medium;
+     color: white;
+     text-decoration: none;
+ }
+
+ img {
+     width: 190px;
+     height: 100px;
+ }
+
+ #minhaDiv {
+
+     width: 60%;
+     height: 0px;
+     color: white;
+
+ }
+
+ h1 {
+     color: white;
+ }
+
+ #caixa {
+     height: 350px;
+     width: 64%;
+     background-color: black;
+     display: flex;
+     border-radius: 10%;
+     flex-direction: column;
+     align-items: center;
+
+ }
+
+ .h1{
+    color: purple;
+ }
